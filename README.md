@@ -134,4 +134,5 @@ HypsAlp is compatible with RuuviTag sensors. RuuviTag is a product of Ruuvi Inno
 ## License
 
 - `points_dataset_ODbL/points.json.gz`: **ODbL 1.0**, as described above.
+- Banner image generated using the Copernicus GLO-30 Digital Elevation Model (DEM) and ESA’s WorldCover.
 - Everything else in this repository: © 2026 the developer of HypsAlp. All rights reserved. The texts of the web page are provided for information and may not be reused without permission.
