@@ -1,6 +1,6 @@
-# HypsAlp
+<img src="assets/HypsAlp-GitHub-title.png"/>
 
-**Altimeter & mountain tools for iPhone.**
+### Altimeter & mountain tools for iPhone
 
 HypsAlp (capital H, capital A, pronounced "ipsalp" - from *hýpsos*, Greek for "height", and Alp) is a barometric altimeter for the mountains with a set of offline tools around it. Its core separates the two causes of a pressure change, a change of altitude and a change of weather, and estimates both at once. The tools (compass, slope, height difference, daylight and way back, sun and shade, moon, lightning distance, oxygen, boiling point, snow profile notebook, emergency card) reuse the same sensors and the same terrain data. Everything runs on-device and works offline: the app itself makes no network calls. Terrain data for Europe comes in regional packs that iOS downloads from Apple's servers.
 
