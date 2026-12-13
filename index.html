@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HypsAlp: support and privacy &amp; terms</title>
-<meta name="description" content="Support, privacy policy and terms of use for HypsAlp, a barometric altimeter and offline mountain toolkit for iPhone.">
+<meta name="description" content="Support, privacy policy and terms of use for HypsAlp, a barometric altimeter and offline mountain toolkit for iPhone and Apple Watch.">
 <style>
   :root {
     --bg: #ffffff;
@@ -109,7 +109,7 @@
 
   <header>
     <h1>HypsAlp</h1>
-    <p>Altimeter &amp; Mountain Tools for iPhone</p>
+    <p>Altimeter &amp; Mountain Tools for iPhone and Apple Watch</p>
     <div class="colorbar" role="presentation"></div>
     <nav aria-label="Page sections">
       <a href="#support">Support</a>
@@ -123,22 +123,23 @@
     <h2>Support</h2>
     <p>Found a problem, or have an idea for HypsAlp? Write to
       <a class="email" href="#contact">hypsalp [at] tuta [dot] io</a>.</p>
-    <p>The quickest way is from inside the app: <strong>Settings ▸ Send Feedback</strong>.
+    <p>The quickest way is from inside the app: <strong>Settings ▸ Support ▸ Send Feedback</strong>.
       This opens a pre-filled email in your mail app containing only the app's name and version.
-      You review the message and send it yourself; nothing is sent automatically.</p>
+      You review the message and send it yourself. Nothing is sent automatically.</p>
     <p class="note">Please don't include other people's personal information in your message.</p>
   </section>
 
   <!-- ================= PRIVACY ================= -->
   <section id="privacy">
     <h2>Privacy policy</h2>
-    <p>In short: HypsAlp does not collect any data. Everything you record or save stays on your iPhone,
-      and nothing leaves it unless you export or share it yourself.</p>
+    <p>In short: HypsAlp does not collect any data. Everything you record or save stays on your iPhone
+      (and on your own Apple Watch, if you use it). Nothing leaves them unless you export or share it
+      yourself.</p>
 
     <dl>
       <dt>No accounts, no tracking, no servers</dt>
       <dd>There is no account, no advertising, no analytics, no tracking and no third-party SDK: the app
-        uses only Apple frameworks. The app itself makes no network calls and works offline; the only
+        uses only Apple frameworks. The app itself makes no network calls and works offline. The only
         downloads are the terrain data packs described below, which iOS fetches from Apple's servers.
         Its App Store privacy label is "Data Not Collected". The developer cannot see any of your data and
         receives nothing from you unless you choose to write an email.</dd>
@@ -149,14 +150,14 @@
         automatically when the app is installed or updated, every other region only when you choose to
         download it, in Settings ▸ Altimeter ▸ Terrain Data. Packs you already have are kept up to date
         by iOS in the background, and a pack you remove stays off your iPhone until you download it
-        again: this holds for the Alps too. The app may suggest a region you are in that you have
-        not downloaded; that suggestion is worked out on your iPhone, and nothing is downloaded unless
+        again, the Alps included. The app may suggest a region you are in that you have
+        not downloaded. That suggestion is worked out on your iPhone, and nothing is downloaded unless
         you tap Download. Nothing about you, your location or your measurements is sent with these
         downloads, and the developer receives no personal data from them. As with any App Store
         download, Apple handles the transfer under
         <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The packs contain
         only public map data, are stored in the app's storage and can be removed at any time, one by
-        one in Settings ▸ Altimeter ▸ Terrain Data or all at once in Settings ▸ Manage Data; deleting
+        one in Settings ▸ Altimeter ▸ Terrain Data or all at once in Settings ▸ Manage Data. Deleting
         the app removes them too.</dd>
 
       <dt>Legal basis</dt>
@@ -168,33 +169,63 @@
       <dd>The app keeps, in its private storage on your phone, only what you create while using it:
         recordings (pressure, fused altitude, the pressure trend, the temperature and humidity of an
         optional external sensor together with which sensor they came from, and, when location is on,
-        GPS positions and the distance computed from them), organized in folders; saved places and custom markers with their precise coordinates (your
-        tent, your car); measurements and alerts (slope and height measurements, snow profiles and the
-        weather alerts that fired, with their time, values, notes and position where available); the
-        last hour of altitude and the pressure-trend history; the altimeter calibration, the sea-level
-        pressure it learned, the air temperature you entered and the calibrations of the experimental
-        acoustic and wind tools; your external sensors (see below); and your settings (units, which
-        tools are shown).</dd>
+        GPS positions and the distance computed from them), organized in folders. Saved places with their
+        precise coordinates (your tent, your car). Markers dropped during a recording from the app, the
+        Live Activity or Apple Watch, stored with that recording (type, time, position and altitude on the
+        track, an optional note), and your marker types. A marker dropped outside a recording, or during
+        a night, becomes a saved place. Measurements and alerts (slope and height measurements, snow
+        profiles and the weather alerts that fired, with their time, values, notes and position where
+        available). The last hour of altitude and the pressure-trend history. The altimeter calibration,
+        the sea-level pressure it learned, the air temperature you entered and the calibrations of the
+        experimental acoustic and wind tools. Your external sensors (see below). Your settings (units,
+        which tools are shown).</dd>
 
       <dt>External sensors</dt>
       <dd>You can keep up to eight RuuviTag or BTHome temperature sensors in a list called
         <strong>My Sensors</strong>, each with an optional name you choose (up to 30 characters). For
-        each sensor the app stores, on your phone only: its kind; its identity (a RuuviTag's Bluetooth
+        each sensor the app stores, on your phone only, its kind, its identity (a RuuviTag's Bluetooth
         MAC address, read from its Bluetooth broadcasts or from its NFC tag, or for a BTHome sensor the
-        identifier iOS assigns to it); what it measures; the date it was added; and when it was last
+        identifier iOS assigns to it), what it measures, the date it was added and when it was last
         seen, with its last temperature. Only <strong>one</strong> sensor at a time is
         <strong>in use</strong>: it is the only one stored in your recordings, together with its
         identifier and the name it had at the time, and the only one read in the background (and only
-        during an active recording). Its temperature corrects the altitude unless you turn off
-        <strong>Trust Its Temperature</strong>, in which case it is only shown and recorded. The other
+        during an active recording). Its temperature corrects the altitude while
+        <strong>Trust Its Temperature</strong> is on. With it off, the temperature is only shown and
+        recorded. The other
         saved sensors are only displayed while the My Sensors screen is open. The app only reads from
         sensors and never changes anything on them.</dd>
+
+      <dt>Apple Watch</dt>
+      <dd>The Apple Watch app is a companion to the iPhone app. Your iPhone measures and computes every
+        value and sends it to the watch over the system's direct link between your paired devices. No
+        server is involved, and nothing reaches the developer. The watch keeps the iPhone's latest state,
+        your position included, to show it and to draw its complications. The iPhone keeps the last state
+        it sent as well, with the position, to answer the watch when it has no fix of its own, and only
+        while a watch with HypsAlp is paired. Settings ▸ Manage Data ▸ Apple Watch clears it. While the
+        iPhone records, the watch shows the recording's summary and can pause or resume it. Stopping it
+        stays on the iPhone. Markers, places and choices you make on the watch are stored on the iPhone,
+        as described above. The watch uses its own GPS and barometer only when the iPhone can't be
+        reached or its values are too old (marked “Watch”), its compass to turn Bearing's arrow and to
+        take a bearing, and its motion sensors for Slope and the experimental tap counter. When it uses its own GPS, it keeps its last
+        fix, only on the watch, so the complications can work out their times. A test counted with the tap counter is only
+        shown on the watch's screen: neither the motion nor the result is kept, on the watch or on the
+        iPhone. HypsAlp never starts a workout session and writes nothing to Health, so it
+        sits beside the apps that record your activity. Deleting the watch app removes its data from the
+        watch.</dd>
+
+      <dt>Wrist alerts</dt>
+      <dd>When you turn on <strong>Altitude Alarm</strong>, <strong>Milestones</strong> or
+        <strong>Course Keeper</strong>, from the watch or the iPhone, the iPhone keeps using location and
+        the barometer in the background even without a recording, with the blue location indicator. It
+        stops when you turn them off, when their job is done, in night mode, when the battery runs low,
+        or after 8 hours at most. No position is saved while it watches. The alerts are local notifications from the iPhone, which watchOS shows on
+        your wrist.</dd>
 
       <dt>Backups and sync</dt>
       <dd>Like any app, HypsAlp's data may be included in the iCloud or computer backups you make of your
         iPhone, under the terms of those services. The app itself does not sync anything through iCloud.
-        You can also export a backup of the app's data as a single file and import it again; importing
-        only adds, it never overwrites. The backup file includes your list of sensors, with their names
+        You can also export a backup of the app's data as a single file and import it again. Importing
+        only adds and never overwrites. The backup file includes your list of sensors, with their names
         and the one in use.</dd>
 
       <dt>How long data is kept</dt>
@@ -204,44 +235,58 @@
       <dt>Deleting data</dt>
       <dd>Settings ▸ Manage Data deletes by category and shows what each category holds before you
         confirm. Erase All Data removes everything you created, offering to write a backup file first,
-        and deletes the list of external sensors too. The terrain packs are public map data, not yours,
-        so Erase All Data leaves them: remove them in Settings ▸ Manage Data ▸ Terrain Packs. Deleting
-        the app removes everything stored on the phone.</dd>
+        and deletes the list of external sensors and what the iPhone keeps for your Apple Watch too.
+        A paired Apple Watch keeps the last state it received until a new one arrives or you delete the
+        watch app. The terrain packs are public map data, so Erase All Data leaves them. Settings ▸
+        Manage Data ▸ Terrain Packs removes them. Deleting the app removes everything stored on the
+        phone.</dd>
 
       <dt>Permissions</dt>
       <dd>Each permission is requested only by the feature that needs it, and the app keeps working
         without it. <strong>Motion &amp; Fitness</strong> reads the barometer for altitude and pressure
         trends. <strong>Location</strong> ("When In Use") provides the GPS altitude that corrects the
-        barometer and the position during recorded hikes; background location is used only while a hike
-        is being recorded, because the phone is usually in a pocket. <strong>Camera</strong> lets you aim
-        at a slope and, with LiDAR, measure its angle; it is also used by the experimental rangefinder and
-        for the flashlight in the Morse SOS. Nothing is recorded or saved. <strong>Microphone</strong> is
-        used only while a tool that needs it is open: the thunder after a lightning flash, the echoes of
-        the acoustic thermometer, the rush of the wind. Sound is turned into measurements on the spot and
-        never recorded or saved. <strong>Bluetooth</strong> is used only if you add an external
-        temperature sensor (a RuuviTag or a BTHome sensor); until then the app never touches Bluetooth
-        and never asks. Background Bluetooth is used only during an active recording, and only to read
-        the one sensor set as in use; the app only reads: nothing is ever written
-        to a sensor. <strong>NFC</strong>, on iPhones that support it, is used only when you choose to
-        add a RuuviTag by holding your iPhone near it: iOS shows its own NFC sheet every time, nothing is
-        read unless you start it, and the app reads the tag's text records once (the sensor's
-        identifier, its Bluetooth MAC address and its firmware version). Nothing is ever written to the
-        tag.
-        <strong>Notifications</strong> are local: weather alerts at night, the turnaround reminder,
-        battery warnings, a paused-recording reminder, arrival at a target altitude.</dd>
+        barometer and the position during recorded hikes. Background location is used only while a hike
+        is being recorded, because the phone is usually in a pocket, or while wrist alerts you turned on
+        are watching. On Apple Watch, <strong>Location</strong> and <strong>Motion</strong> are asked
+        for only when the watch has to measure on its own, and for Slope. <strong>Camera</strong> lets you aim
+        at a slope and, with LiDAR, measure its angle. It is also used by the experimental rangefinder,
+        by the LiDAR of the experimental acoustic thermometer and for the flashlight in the Morse SOS.
+        Nothing is recorded or saved. <strong>Microphone</strong> is used only while a tool that needs
+        it is open: the thunder after a lightning flash, the echoes of the acoustic thermometer, the
+        rush of the wind. Sound is turned into measurements on the spot and never recorded or saved.
+        <strong>Bluetooth</strong> is used only if you add an external temperature sensor (a RuuviTag
+        or a BTHome sensor). Until then the app never touches Bluetooth and never asks. Background
+        Bluetooth is used only during an active recording, and only to read the one sensor set as in
+        use. The app only reads, and nothing is ever written to a sensor. <strong>NFC</strong>, on
+        iPhones that support it, is used only when you choose to add a RuuviTag by holding your iPhone
+        near it. iOS shows its own NFC sheet every time, nothing is read unless you start it, and the
+        app reads the tag's text records once (the sensor's identifier, its Bluetooth MAC address and
+        its firmware version). Nothing is ever written to the tag.
+        <strong>Notifications</strong> are local: weather alerts at night or while recording, the
+        turnaround reminder, battery warnings, a paused-recording reminder, arrival at a target
+        altitude, and the wrist alerts.</dd>
 
-      <dt>Lock Screen, Live Activity and widget</dt>
-      <dd>During a recording, a Live Activity and a widget show your altitude and recording data on the
-        Lock Screen. They are displayed by iOS on your device and transmitted nowhere.</dd>
+      <dt>Lock Screen, Live Activity, widgets and complications</dt>
+      <dd>The widgets show your last altitude and sea-level pressure on the Home Screen and the Lock
+        Screen. During a recording, a Live Activity shows your altitude and recording data on the Lock
+        Screen, and on a paired Apple Watch the Smart Stack shows your altitude, ascent and the
+        number of markers. The watch's complications show only times, such as daylight left or the next
+        golden hour, worked out from the last known position, the iPhone's or, when newer, the watch's
+        own. All of these are displayed by iOS and
+        watchOS on your own devices and transmitted nowhere.</dd>
 
       <dt>When data leaves your phone</dt>
       <dd>Data leaves your phone only when you explicitly export or share it, through the share sheet or
-        the Files app: CSV, GPX, CAAML and A4 PDF exports of recordings, saved places and snow profiles;
-        a shareable picture of a recording; a backup file; and the emergency card text, which contains
-        your coordinates and is meant for rescuers. Two switches protect you: <strong>Include Location
-        in Exports</strong>, in Settings ▸ Privacy Settings, is on by default and can be turned off, and
-        without it the CSV, GPX, CAAML and PDF exports carry no coordinates; <strong>Shared Pictures</strong> can hide the start and/or the end of a track within
-        a radius of 200 m to 2 km, so a picture does not reveal your home or the trailhead. Diagnostics
+        the Files app. That means the CSV, GPX (with the recording's markers), CAAML and A4 PDF exports
+        of recordings, saved places and snow profiles, your slope measurements as text, a shareable
+        picture of a recording, a backup file, and the emergency card text, which contains your
+        coordinates and is meant for rescuers. The iPhone also sends what the watch app shows to your
+        own paired Apple Watch, over the direct link between the two devices. Two switches protect you.
+        <strong>Include Location in Exports</strong>, in Settings ▸ Privacy Settings, is on by default
+        and can be turned off. Without it the CSV, CAAML and PDF exports and the slope measurements
+        carry no coordinates, and there are no GPX files. <strong>Shared Pictures</strong> can hide the
+        start and/or the end of a track within a radius of 200 m to 2 km, so a picture does not reveal
+        your home or the trailhead. Diagnostics
         pages never carry your position, and the sensor diagnostics report cannot be shared at all.</dd>
 
       <dt>When you email the developer</dt>
@@ -257,7 +302,7 @@
       <dd>The only personal data the developer may hold is the emails you send. Depending on where you
         live, you may have the right to access, correct or delete that data, to object to its processing,
         and to lodge a complaint with your data-protection authority. In the EU/EEA these rights come from
-        the GDPR; in Italy the authority is the Garante per la protezione dei dati personali. To exercise
+        the GDPR. In Italy the authority is the Garante per la protezione dei dati personali. To exercise
         any right, write to <a class="email" href="#contact">hypsalp [at] tuta [dot] io</a>.</dd>
 
       <dt>Children</dt>
@@ -265,12 +310,12 @@
 
       <dt>Third-party data in the app</dt>
       <dd>The terrain packs contain third-party data: the Copernicus DEM GLO-30 elevation model
-        (Copernicus WorldDEM-30 license; relief images carry the attribution the license requires);
-        tree cover derived from ESA WorldCover 10 m 2021 v200 (CC BY 4.0; © ESA WorldCover project 2021 /
-        Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium; changed
+        (Copernicus WorldDEM-30 license, and relief images carry the attribution the license requires),
+        tree cover derived from ESA WorldCover 10 m 2021 v200 (CC BY 4.0, © ESA WorldCover project 2021 /
+        Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, changed
         from the original: the “Tree cover” class was resampled to the terrain grid as a percentage of
-        each cell); surveyed points from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0); and, for
-        the map of the regions, coastlines from Natural Earth (public domain). The app itself bundles
+        each cell), and surveyed points from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0). The
+        map of the regions uses coastlines from Natural Earth (public domain). The app itself bundles
         NOAA's World Magnetic Model WMM2025 (public domain). The dataset of summits, saddles, passes,
         huts and bivouacs is a Derivative Database of OpenStreetMap data, released under the
         <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0 (ODbL)</a>
@@ -279,7 +324,7 @@
         The full attributions are in Settings ▸ Data &amp; Licenses.</dd>
 
       <dt>This website</dt>
-      <dd>This page uses no cookies and no analytics. It is hosted on GitHub Pages; as with any website,
+      <dd>This page uses no cookies and no analytics. It is hosted on GitHub Pages. As with any website,
         the hosting provider may record technical data such as IP addresses in its server logs, under
         <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</dd>
 
@@ -299,7 +344,7 @@
     <h2>Terms of use</h2>
 
     <dl>
-      <dt>An instrument and a notebook, not a verdict</dt>
+      <dt>An instrument and a notebook</dt>
       <dd>HypsAlp is an aid for the mountains. It is <strong>not</strong> a certified navigation,
         meteorological or safety device, and it does not replace a map, a compass, training, or judgment
         in the field. Altitude, pressure trends, slope and height readings, daylight and way-back times
@@ -307,18 +352,19 @@
         arrival-time estimates.</dd>
 
       <dt>Storm warning</dt>
-      <dd>The storm warning is a hint from the barometer, not a forecast: a fast fall in pressure, or the
+      <dd>The storm warning is a clue from the barometer and no forecast: a fast fall in pressure, or the
         pressure jump typical of a gust front. Afternoon heat thunderstorms can give no barometric signal
         at all.</dd>
 
       <dt>Snow profile</dt>
       <dd>The snow profile is a notebook. It records your own observations and does <strong>not</strong>
-        assess snowpack stability or avalanche danger; it does not replace the avalanche bulletin,
+        assess snowpack stability or avalanche danger. It does not replace the avalanche bulletin,
         training and judgment on the terrain.</dd>
 
       <dt>Lightning, oxygen, estimates</dt>
-      <dd>The lightning distance is an indication, not an alerting service: the first thunder comes from
-        the nearest point of the channel. The oxygen reading is physical information, not medical advice.
+      <dd>The lightning distance is an indication and no alerting service: the first thunder comes from
+        the nearest point of the channel. The oxygen reading is physical information and no medical
+        advice.
         Freezing level and sun-and-shade hours are estimates: the real lapse rate varies, winter
         inversions throw it off, and the 30 m elevation model shows forests at the height of the
         treetops and knows nothing of buildings or boulders.</dd>
@@ -327,10 +373,20 @@
       <dd>The emergency card helps you read your position and places calls through the normal phone
         dialer. It sits beside the iOS Emergency SOS and satellite SOS and does not replace them: in an
         emergency, use the official emergency features of your phone and call the rescue number of the
-        country you are in.</dd>
+        country you are in. On Apple Watch, the Emergency blade shows the same position and points to
+        the watch's own Emergency SOS. It never places a call.</dd>
+
+      <dt>Apple Watch and wrist alerts</dt>
+      <dd>The Apple Watch app needs a paired iPhone with HypsAlp. Altitude Alarm, Milestones and Course
+        Keeper are helpful aids and no guarantees. They come from your iPhone, so they depend on it being with you,
+        on its GPS and on its notifications reaching the watch. A Focus or a Do Not Disturb setting can
+        hold them back. With the iPhone out of reach, the watch measures on its own and says so: those
+        values are estimates.</dd>
 
       <dt>Experimental tools</dt>
-      <dd>Tools marked as experimental are off by default and provided for curiosity and testing. Their
+      <dd>Tools marked as experimental, on the iPhone and on Apple Watch, are off by default and provided
+        for curiosity and testing. The tap counter on the watch counts the taps of a snow stability test,
+        and the reading of the test stays yours. Their
         results may be inaccurate and must not be used for safety-related decisions. Some tools, or parts
         of them, are hidden or reduced on iPhones without the hardware they need, such as LiDAR.</dd>
 
@@ -339,8 +395,8 @@
         Liechtenstein, Iceland, Andorra, Monaco, San Marino, Vatican City, the Western Balkans and the
         whole of Cyprus (not the Azores, Madeira, the Canary Islands, Svalbard or overseas territories),
         in regions built around mountain ranges. Terrain data is available only in the regions you have
-        downloaded; elsewhere the app still works as a barometric altimeter and says so. Downloading a
-        region needs an internet connection and free storage, and depends on Apple's servers; once
+        downloaded. Elsewhere the app works as a barometric altimeter and says so. Downloading a
+        region needs an internet connection and free storage, and depends on Apple's servers. Once
         downloaded, the data works offline. Settings ▸ Altimeter ▸ Terrain Data lists the regions, the mountain ranges
         and countries each one covers, and what is installed.</dd>
 
@@ -351,7 +407,7 @@
 
       <dt>Your responsibility</dt>
       <dd>You are responsible for how you use the app and for what you share from it. Exports with
-        location enabled and the emergency card text contain your precise coordinates; review them before
+        location enabled and the emergency card text contain your precise coordinates. Review them before
         sharing. Do not rely on HypsAlp where a certified instrument is required.</dd>
 
       <dt>Limitation of liability</dt>
@@ -362,9 +418,9 @@
       <dt>License</dt>
       <dd>HypsAlp is proprietary software. All rights reserved. Third-party data and its licenses are
         listed in Settings ▸ Data &amp; Licenses. The points dataset in the terrain packs is a Derivative Database of
-        OpenStreetMap data released under the ODbL 1.0 (see above); the ODbL applies to that dataset only,
-        not to the app. Snow grain shapes and classes follow the international snow classification
-        (Fierz et al., 2009); the symbols shown are drawn by HypsAlp and are not the IACS symbol font.
+        OpenStreetMap data released under the ODbL 1.0 (see above). The ODbL applies to that dataset
+        only. Snow grain shapes and classes follow the international snow classification
+        (Fierz et al., 2009). The symbols shown are drawn by HypsAlp and are not the IACS symbol font.
         CAAML is a format of the Canadian Avalanche Association. HypsAlp is not affiliated with IACS,
         UNESCO or the CAA.</dd>
 
@@ -372,14 +428,15 @@
       <dd>RuuviTag is a product of Ruuvi Innovations Ltd (Oy), and Ruuvi® is a registered trademark of
         Ruuvi Innovations Ltd (Oy). BTHome is an open standard maintained at
         <a href="https://bthome.io">bthome.io</a>. The Bluetooth® word mark is a registered trademark
-        owned by Bluetooth SIG, Inc. iPhone, iOS, iCloud and App Store are trademarks of Apple Inc.
+        owned by Bluetooth SIG, Inc. iPhone, Apple Watch, iOS, watchOS, iCloud and App Store are
+        trademarks of Apple Inc.
         HypsAlp is an independent app and is not affiliated with, endorsed or sponsored by any of these
         parties. Their names are used only to describe compatibility.</dd>
     </dl>
   </section>
 
   <footer>
-    <p>Last updated: November 22, 2026</p>
+    <p>Last updated: December 13, 2026</p>
     <p>© 2026 the developer of HypsAlp. All rights reserved.</p>
   </footer>
 
